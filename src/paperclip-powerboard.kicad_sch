@@ -12479,7 +12479,7 @@
 				)
 			)
 		)
-		(property "Value" "LM74700QDBVRQ1"
+		(property "Value" "MX74700T"
 			(at 87.63 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12544,7 +12544,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2941042"
+		(property "LCSC Part" "C22468156"
 			(at 87.63 129.54 0)
 			(hide yes)
 			(show_name no)
